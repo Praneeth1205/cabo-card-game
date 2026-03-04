@@ -4,11 +4,6 @@ A mobile implementation of the popular **Cabo card game** built with React Nativ
 
 ---
 
-## 📱 Screenshots
-
-> _Add screenshots of your app here_
-
----
 
 ## ✨ Features
 
