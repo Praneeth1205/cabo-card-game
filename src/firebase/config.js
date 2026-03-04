@@ -5,7 +5,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 
 
 const firebaseConfig = {
-  apiKey: "AIzaSyCjjRYGuBgs9X4t7wCVrZzcyBEQjfPSYQc",
+  apiKey: "YOUR API KEY",
   authDomain: "cabo-game-918e6.firebaseapp.com",
   projectId: "cabo-game-918e6",
   storageBucket: "cabo-game-918e6.firebasestorage.app",
